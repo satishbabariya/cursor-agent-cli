@@ -169,7 +169,7 @@ The CLI provides clear error messages for common issues:
 
 ### Prerequisites
 
-- Go 1.21 or later
+- Go 1.25 or later
 - Access to Cursor Background Agents API
 
 ### Building from Source
